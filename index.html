@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gyantaraa</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      line-height: 1.6;
+      color: #222;
+      background: #f7f9fc;
+    }
+
+    header {
+      background: #0f172a;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      background: #1e293b;
+      padding: 10px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1000px;
+      margin: auto;
+      padding: 20px;
+    }
+
+    section {
+      margin: 40px 0;
+      padding: 20px;
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    }
+
+    h2 {
+      margin-bottom: 15px;
+      color: #0f172a;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 50px 20px;
+      background: #e2e8f0;
+      border-radius: 10px;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      margin-top: 10px;
+    }
+
+    .blog-post {
+      border-left: 4px solid #0f172a;
+      padding-left: 15px;
+      margin-bottom: 20px;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 10px;
+    }
+
+    .gallery div {
+      background: #cbd5e1;
+      height: 150px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 8px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #0f172a;
+      color: white;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Gyantaraa</h1>
+  <p>Bridging cultures through English learning</p>
+</header>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#blog">Journey</a>
+  <a href="#gallery">Gallery</a>
+  <a href="#impact">Impact</a>
+</nav>
+
+<div class="container">
+
+  <!-- HERO -->
+  <section id="home" class="hero">
+    <h2>Welcome to Gyantaraa</h2>
+    <p>A student-led initiative helping learners improve English while sharing cultures.</p>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <h2>About the Project</h2>
+    <p>
+      Gyantaraa is a small student-led initiative focused on improving English communication skills
+      through conversation practice and cultural exchange. Students learn by interacting, sharing ideas,
+      and exploring different traditions and perspectives.
+    </p>
+  </section>
+
+  <!-- BLOG -->
+  <section id="blog">
+    <h2>Journey (Blog)</h2>
+
+    <div class="blog-post">
+      <h3>Session 1 - Introduction</h3>
+      <p><strong>Date:</strong> Insert Date</p>
+      <p>Students introduced themselves in English and practiced basic greetings. We focused on confidence and speaking full sentences.</p>
+    </div>
+
+    <div class="blog-post">
+      <h3>Session 2 - Cultural Exchange</h3>
+      <p><strong>Date:</strong> Insert Date</p>
+      <p>Students shared traditions from their culture and compared similarities and differences while practicing English speaking.</p>
+    </div>
+
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery">
+    <h2>Gallery</h2>
+    <div class="gallery">
+      <div>Photo 1</div>
+      <div>Photo 2</div>
+      <div>Photo 3</div>
+      <div>Video</div>
+    </div>
+  </section>
+
+  <!-- IMPACT -->
+  <section id="impact">
+    <h2>Impact</h2>
+    <ul>
+      <li>Students improved English speaking confidence</li>
+      <li>Regular weekly learning sessions conducted</li>
+      <li>Cultural awareness increased through discussions</li>
+    </ul>
+  </section>
+
+</div>
+
+<footer>
+  <p>© 2026 Gyantaraa Project</p>
+</footer>
+
+</body>
+</html>
